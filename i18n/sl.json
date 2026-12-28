@@ -49,6 +49,7 @@
 	"matomoanalytics-labels-visitpass-info": "Tukaj je prikazano, koliko časa mine, preden obiskovalci znova obiščejo ta viki.",
 	"matomoanalytics-labels-website": "Napotitve s spletnega mesta",
 	"matomoanalytics-labels-website-info": "Tukaj so prikazane napotitve z drugih spletnih mest. To je dober način za izboljšanje vidnosti v iskalnikih.",
+	"matomoanalytics-rest-permission-denied": "Nimate dovoljenja za ogled analitičnih podatkov.",
 	"right-noanalytics": "Ni za sledenje z Matomojem",
 	"right-viewanalytics": "Ogled analitike in statistike vikija, ki jo je zbral Matomo"
 }
